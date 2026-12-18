@@ -15,7 +15,7 @@ Features
 - Persistent contact form saving inquiries to MySQL (`contact_messages`)
 
 Project Structure
-'''text
+```text
 portfolio-system/
 ├── frontend/           React + Vite UI
 ├── backend/            Node.js + Express API
@@ -23,4 +23,4 @@ portfolio-system/
 ├── docker-compose.yml  Multi-container orchestration
 ├── .env.example        Environment variable template
 └── .gitignore
-'''
+
