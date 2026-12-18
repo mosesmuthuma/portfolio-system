@@ -1,4 +1,8 @@
- Moses Muthuma — Full-Stack Portfolio System
+Frontend URL - https://portfolio-web-rcnh.onrender.com
+Backend  URL - https://portfolio-api-7zsm.onrender.com
+Repository URL - https://github.com/mosesmuthuma/portfolio-system
+
+Moses Muthuma — Full-Stack Portfolio System
 
 A containerized full-stack personal portfolio showcasing software engineering projects, technical skills, CV, and a working contact form backed by MySQL 8.
 
