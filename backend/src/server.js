@@ -22,6 +22,9 @@ app.use((err, _req, res, _next) => {
   res.status(500).json({ error: 'Internal server error' });
 });
 
+app.get("/", (req, res) => {
+  res.json({ status: "ok", service: "portfolio-api" });
+});
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Portfolio API running on port ${PORT}`);
 });
