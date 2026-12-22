@@ -48,7 +48,7 @@ export const FALLBACK_PORTFOLIO = {
       ],
       tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'REST API', 'Stripe'],
       github_url: 'https://github.com/mosesmuthuma/travel-office-system',
-      live_demo_url: null,
+      live_demo_url: 'https://travel-office-client.vercel.app',
       image_path: '/images/project-tour.jpg',
     },
     {
